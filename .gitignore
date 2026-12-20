@@ -1,0 +1,36 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ansible
+ansible/inventory.ini
+ansible/collections/
+*.retry
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+authorized_key.json
+id_ed25519
+id_rsa
+vvot09_nextcloud
+
+# Temporary files
+*.log
+*.swp
+*~
+pycache/
+.vscode/
+.idea/
